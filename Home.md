@@ -20,14 +20,17 @@ Pour ce projet de développement web, nous avons trouvé un client qui aimerait 
   - Pour le partage de fichiers : Github.
   - Pour le gestion du temps : Clockify.
   - Pour la gestion des tâches : Trello.
+
+
   
    ## Rapports 
-   Rapport 1 : [https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Rapport_Coaching1.pdf ](Rapport 1)
-   Retour Rapport 1: https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Compte_rendu_Coaching1.pdf
+   [Rapport 1](https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Rapport_Coaching1.pdf)
    
-   Rapport 2 : https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Rapport_Coaching2.pdf
+   [Retour rapport 1](https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Compte_rendu_Coaching1.pdf)
    
-   Retour Rapport 2: https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Compte_rendu_Coaching2.docx
+   [Rapport 2](https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Rapport_Coaching2.pdf) 
+   
+   [Retour rapport 2](https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Compte_rendu_Coaching2.docx)
    
    Rapport 3 : 
    
