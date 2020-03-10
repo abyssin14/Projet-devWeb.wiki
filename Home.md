@@ -17,9 +17,9 @@ Pour ce projet de développement web, nous avons trouvé un client qui aimerait 
   - DB : Mysql
   
   ## Outils de travail
-  - Pour le partage de fichiers : Github.
+  - Pour le partage de fichiers : [Github](https://github.com/abyssin14/Projet-devWeb)
   - Pour le gestion du temps : Clockify.
-  - Pour la gestion des tâches : Trello.
+  - Pour la gestion des tâches : [Trello](https://trello.com/b/YJ9fXbzf/projet-devweb)
 
 
   
