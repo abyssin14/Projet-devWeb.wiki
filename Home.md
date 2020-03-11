@@ -32,7 +32,7 @@ Pour ce projet de développement web, nous avons trouvé un client qui aimerait 
    
    [Retour rapport 2](https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Compte_rendu_Coaching2.docx)
    
-   Rapport 3 : 
+   [Rapport 3](https://github.com/abyssin14/Projet-devWeb/blob/master/Rapports/Rapport_Coaching3.pdf)
    
    
    ## Références
