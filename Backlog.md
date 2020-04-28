@@ -1,7 +1,7 @@
 # Backlog
 
 ## User stories (par ordre de priorité) : 
- ####1. En tant qu'utilisateur, je peux accéder au site du mariage en ligne.<br/><br/>
+ #### 1. En tant qu'utilisateur, je peux accéder au site du mariage en ligne.<br/><br/>
  2. En tant qu'utilisateur, je peux me créer un compte et me connecter avec celui-ci afin d'accéder à son contenu.<br/><br/>
  3. En tant qu'utilisateur et client, je dispose d'une barre de navigation pour passer d'une page à l'autre sans 
     rechargement de la page.<br/><br/>
