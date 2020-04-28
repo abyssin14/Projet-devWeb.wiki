@@ -1,5 +1,6 @@
 # Backlog
-
+Pour notre organisation nous utilisons l'outil "Trello".
+Vous trouverez ces mêmes user stories en plus détaillées (checklist, description, maquettes,...) ainsi que leur état d'avancement [ici](https://trello.com/b/YJ9fXbzf/projet-devweb).
 ## User stories (par ordre de priorité) : 
  1. En tant qu'utilisateur, je peux accéder au site du mariage en ligne.<br/><br/>
  2. En tant qu'utilisateur, je peux me créer un compte et me connecter avec celui-ci afin d'accéder à son contenu.<br/><br/>
