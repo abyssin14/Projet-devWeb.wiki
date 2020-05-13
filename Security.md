@@ -1,6 +1,10 @@
 # Sécurité
 ## Côté serveur
-Notre site est hébergé sur un vps qui nous a été fourni dans le cadre de ce cours. Le site est disponible en https avec un certificat ssl non-validé (car payant) mais la sécurité https reste toutefois active.
+Notre site est hébergé sur un vps qui nous a été fourni dans le cadre de ce cours. 
+
+Premièrement notre site est disponible en https avec un certificat ssl non-validé (car payant) mais la sécurité https reste toutefois active.
+
+Ensuite, nous avons configurer le framework Fail2Ban, ce qui va nous protéger des attaques contre nos services en bloquant les adresses IP inconnues qui tentent de pénétrer dans notre système.
 
 De plus, l'accès au vps via l'utilisateur root est désactivé, pour y accéder nous utilisons un compte que nous avons créé.
 
