@@ -1,1 +1,8 @@
-securité
+# Sécurité
+## Côté serveur
+Notre site est hébergé sur un vps qui nous a été fourni dans le cadre de ce cours. Le site est disponible en https avec un certificat ssl non-validé (car payant) mais la sécurité https reste toutefois active.
+
+## Côté logiciel
+La connexion à notre site est réservée  aux invités du mariage. Lors de notre première visite sur le site nous somme dirigé vers un formulaire de connexion (les identifiants de connexion seront fourni au préalable par les mariés).
+Au niveau des frameworks nous utilisons Symfony 5 (dernière version) ce qui nous assure une certaine sécurité puisque nous utilisons les outils de ce framework essentiellement. D'abord pour le lien avec la base de donnée qui se fait via l'ORM de Symfony (Doctrine), ensuite pour notre api (Api-Platform) qui a été générée par une librairie Symfony, enfin nous utilisons l'outil de sécurité de symfony pour gérer les utilisateurs et encoder leur mot de passe.
+L'utilisation de l'outil de sécurité de Symfony nous permet de choisir l'encodage des mots de passes (
