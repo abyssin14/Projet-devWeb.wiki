@@ -1,6 +1,9 @@
 # Sécurité
 ## Côté serveur
 Notre site est hébergé sur un vps qui nous a été fourni dans le cadre de ce cours. Le site est disponible en https avec un certificat ssl non-validé (car payant) mais la sécurité https reste toutefois active.
+L'accès au vps via l'utilisateur root est désactivé, pour y accéder nous utilisons un compte que nous avons créé.
+Le port sftp de base(22) a été bloqué et changé (5285) donc plus difficile à trouver en cas d'attaque.
+
 
 ## Côté logiciel
 La connexion à notre site est réservée  aux invités du mariage. Lors de notre première visite sur le site nous somme dirigé vers un formulaire de connexion (les identifiants de connexion seront fourni au préalable par les mariés).
