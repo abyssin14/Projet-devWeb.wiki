@@ -1,8 +1,10 @@
 # Sécurité
 ## Côté serveur
 Notre site est hébergé sur un vps qui nous a été fourni dans le cadre de ce cours. Le site est disponible en https avec un certificat ssl non-validé (car payant) mais la sécurité https reste toutefois active.
-L'accès au vps via l'utilisateur root est désactivé, pour y accéder nous utilisons un compte que nous avons créé.
-Le port sftp de base(22) a été bloqué et changé (5285) donc plus difficile à trouver en cas d'attaque.
+
+De plus, l'accès au vps via l'utilisateur root est désactivé, pour y accéder nous utilisons un compte que nous avons créé.
+
+Enfin, le port sftp de base(22) a été bloqué et changé (5285) donc plus difficile à trouver en cas d'attaque.
 
 
 ## Côté logiciel
