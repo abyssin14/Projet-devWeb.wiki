@@ -11,5 +11,7 @@ L'utilisation de l'outil de sécurité de Symfony nous permet de choisir l'encod
 
 ## Côté Base de données
 La première sécurité mise en place est la connexion de notre Api vers la Base de donnée : cette connexion ne se fait pas en root.
+
 Deuxièmement, Nous avons créé des groupes d'utilisateurs afin d'empêcher de faire des requêtes si nous ne sommes pas connecté au site et de bloquer certaines requêtes seulement disponible pour les administrateurs.
+
 Troisièmement, la validation des champs lors de requêtes post est gérée à tous les niveaux  : d'abord une vérification frontend via react, ensuite une vérification au niveau de l'api (type de donnée attendue, NotBlank/NotNull, length,...) et enfin au niveau de la base de donnée (type de donnée attendue, NotNull)
