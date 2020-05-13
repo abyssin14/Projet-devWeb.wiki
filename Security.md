@@ -8,6 +8,7 @@ La connexion à notre site est réservée  aux invités du mariage. Lors de notr
 Au niveau des frameworks nous utilisons Symfony 5 (dernière version) ce qui nous assure une certaine sécurité puisque nous utilisons les outils de ce framework essentiellement. D'abord pour le lien avec la base de donnée qui se fait via l'ORM de Symfony (Doctrine), ensuite pour notre api (Api-Platform) qui a été générée par une librairie Symfony, enfin nous utilisons l'outil de sécurité de symfony pour gérer les utilisateurs et encoder leur mot de passe.
 
 L'utilisation de l'outil de sécurité de Symfony nous permet de choisir l'encodage des mots de passes (algorithm: bcrypt cost: 12).Cela nous permet également la création de rôles (ROLE_ADMIN et ROLE_USER) afin de bloquer l'accès au site (via url) à des utilisateurs non-identifiés mais aussi de distinguer l'accessibilité de certaines pages en fonction du rôle de l'utilisateur (exemple: page administration).
+![](https://github.com/abyssin14/Projet-devWeb/blob/master/Images/S%C3%A9curity_yaml.png)
 
 ## Côté Base de données
 La première sécurité mise en place est la connexion de notre Api vers la Base de donnée : cette connexion ne se fait pas en root.
