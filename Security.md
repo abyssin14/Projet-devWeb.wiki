@@ -14,7 +14,7 @@ Enfin, le port sftp de base(22) a été bloqué et changé (5285) donc plus diff
 ## Côté logiciel
 La connexion à notre site est réservée  aux invités du mariage. Lors de notre première visite sur le site nous somme dirigé vers un formulaire de connexion (les identifiants de connexion seront fourni au préalable par les mariés).
 
-Au niveau des frameworks nous utilisons Symfony 5 (dernière version) ce qui nous assure une certaine sécurité puisque nous utilisons les outils de ce framework essentiellement. D'abord pour le lien avec la base de donnée qui se fait via l'ORM de Symfony (Doctrine), ensuite pour notre api (Api-Platform) qui a été générée par une librairie Symfony, enfin nous utilisons l'outil de sécurité de symfony pour gérer les utilisateurs et encoder leur mot de passe.
+Au niveau des frameworks nous utilisons Symfony (v4.14.4 soit l'une des dernière version) ce qui nous assure une certaine sécurité puisque nous utilisons les outils de ce framework essentiellement. D'abord pour le lien avec la base de donnée qui se fait via l'ORM de Symfony (Doctrine v5.0.5), ensuite pour notre api (Api-Platform v2.5) qui a été générée par une librairie Symfony, enfin nous utilisons l'outil de sécurité (symfony/security v5.0.5) de symfony pour gérer les utilisateurs et encoder leur mot de passe.
 
 L'utilisation de l'outil de sécurité de Symfony nous permet de choisir l'encodage des mots de passes (algorithm: bcrypt cost: 12).Cela nous permet également la création de rôles (ROLE_ADMIN et ROLE_USER) afin de bloquer l'accès au site (via url) à des utilisateurs non-identifiés mais aussi de distinguer l'accessibilité de certaines pages en fonction du rôle de l'utilisateur (exemple: page administration).
 
